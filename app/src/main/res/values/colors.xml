@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="fundo">#FF0A0A0A</color>
+    <color name="painel">#FF141414</color>
+    <color name="destaque">#FF00FF9C</color>
+    <color name="texto">#FFF0F0F0</color>
+    <color name="texto_mudo">#FF8A8A8A</color>
+</resources>
